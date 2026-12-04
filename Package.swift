@@ -18,9 +18,9 @@ let package = Package(
         .package(url: "https://github.com/rule-codes/ascii", branch: "main"),
         .package(url: "https://github.com/rule-codes/ietf-rfc-3986", branch: "main"),
         .package(url: "https://github.com/rule-codes/builder", branch: "main"),
-        .package(url: "https://github.com/rule-codes/buffer-linear", branch: "main"),
+        .package(url: "https://github.com/rule-codes/buffer", branch: "main", traits: ["Linear"]),
         .package(
-            url: "https://github.com/rule-codes/memory-allocation",
+            url: "https://github.com/rule-codes/memory",
             branch: "main",
             traits: ["MemorySmall"]
         ),
@@ -33,9 +33,9 @@ let package = Package(
                 .product(name: "ASCII", package: "ascii"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Builder", package: "builder"),
-                .product(name: "Buffer Linear", package: "buffer-linear"),
-                .product(name: "Memory Allocator", package: "memory-allocation"),
-                .product(name: "Memory Small", package: "memory-allocation"),
+                .product(name: "Buffer Linear", package: "buffer"),
+                .product(name: "Memory Allocator", package: "memory"),
+                .product(name: "Memory Small", package: "memory"),
                 .product(name: "Storage", package: "storage"),
             ]
         ),
