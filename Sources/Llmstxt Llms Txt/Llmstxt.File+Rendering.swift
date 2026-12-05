@@ -1,5 +1,5 @@
 import ASCII
-import RFC_3986
+import IETF_RFC_3986
 
 extension Llmstxt.File {
     public var bytes: [UInt8] {

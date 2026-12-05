@@ -31,7 +31,7 @@ let package = Package(
             name: "Llmstxt Llms Txt",
             dependencies: [
                 .product(name: "ASCII", package: "ascii"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Builder", package: "builder"),
                 .product(name: "Buffer Linear", package: "buffer"),
                 .product(name: "Memory", package: "memory"),
@@ -43,7 +43,7 @@ let package = Package(
             name: "Llmstxt Llms Txt Tests",
             dependencies: [
                 .target(name: "Llmstxt Llms Txt"),
-                .product(name: "RFC 3986", package: "ietf-rfc-3986"),
+                .product(name: "IETF RFC 3986", package: "ietf-rfc-3986"),
             ]
         ),
     ],

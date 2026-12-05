@@ -1,4 +1,4 @@
-public import RFC_3986
+public import IETF_RFC_3986
 
 extension Llmstxt.Link {
     public enum Error: Swift::Error, Sendable, Equatable {

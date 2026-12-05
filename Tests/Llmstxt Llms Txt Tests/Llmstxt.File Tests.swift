@@ -1,5 +1,5 @@
 import Llmstxt_Llms_Txt
-import RFC_3986
+import IETF_RFC_3986
 import Testing
 
 enum `Llmstxt.File Tests` {}

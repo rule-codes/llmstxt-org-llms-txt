@@ -25,7 +25,7 @@ extension Llmstxt.Section {
         var buffer = content()
         var links: [Llmstxt.Link] = []
         while !buffer.isEmpty {
-            links.append(buffer.remove.first())
+            links.append(buffer.remove(from: .front))
         }
         self.init(title, links: links)
     }
