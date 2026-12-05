@@ -12,7 +12,7 @@ let package = Package(
         .visionOS(.v27),
     ],
     products: [
-        .library(name: "Llmstxt Org Llms Txt", targets: ["Llmstxt Org Llms Txt"])
+        .library(name: "Llmstxt Llms Txt", targets: ["Llmstxt Llms Txt"])
     ],
     dependencies: [
         .package(url: "https://github.com/rule-codes/ascii", branch: "main"),
@@ -28,7 +28,7 @@ let package = Package(
     ],
     targets: [
         .target(
-            name: "Llmstxt Org Llms Txt",
+            name: "Llmstxt Llms Txt",
             dependencies: [
                 .product(name: "ASCII", package: "ascii"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
@@ -40,9 +40,9 @@ let package = Package(
             ]
         ),
         .testTarget(
-            name: "Llmstxt Org Llms Txt Tests",
+            name: "Llmstxt Llms Txt Tests",
             dependencies: [
-                .target(name: "Llmstxt Org Llms Txt"),
+                .target(name: "Llmstxt Llms Txt"),
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
             ]
         ),
