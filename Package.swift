@@ -34,7 +34,7 @@ let package = Package(
                 .product(name: "RFC 3986", package: "ietf-rfc-3986"),
                 .product(name: "Builder", package: "builder"),
                 .product(name: "Buffer Linear", package: "buffer"),
-                .product(name: "Memory Allocator", package: "memory"),
+                .product(name: "Memory", package: "memory"),
                 .product(name: "Memory Small", package: "memory"),
                 .product(name: "Storage", package: "storage"),
             ]
