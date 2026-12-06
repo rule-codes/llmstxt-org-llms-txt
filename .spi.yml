@@ -2,4 +2,4 @@ version: 1
 builder:
   configs:
   - documentation_targets:
-    - Llmstxt Llms Txt
+    - Llms Txt
