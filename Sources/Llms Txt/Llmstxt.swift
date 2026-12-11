@@ -1,1 +1,1 @@
-public enum Llmstxt {}
+@frozen public enum Llmstxt {}

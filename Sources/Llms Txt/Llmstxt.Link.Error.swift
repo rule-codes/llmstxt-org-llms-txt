@@ -1,7 +1,7 @@
 public import IETF_RFC_3986
 
 extension Llmstxt.Link {
-    public enum Error: Swift::Error, Sendable, Equatable {
+    @frozen public enum Error: Swift::Error, Sendable, Equatable {
         case missingLink
         case unclosedName
         case emptyName

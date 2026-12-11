@@ -1,5 +1,5 @@
 extension Llmstxt.File {
-    public enum Error: Swift::Error, Sendable, Equatable {
+    @frozen public enum Error: Swift::Error, Sendable, Equatable {
         case invalidUTF8
         case missingTitle
         case emptyTitle(line: Int)
