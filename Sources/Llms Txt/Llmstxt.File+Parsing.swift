@@ -12,7 +12,11 @@ extension Llmstxt.File {
         if bytes.starts(with: [0xEF, 0xBB, 0xBF]) {
             bytes.removeFirst(3)
         }
-        guard String(validating: bytes, as: UTF8.self) != nil else { throw .invalidUTF8 }
+        do throws(UTF8.ValidationError) {
+            _ = try UTF8Span(validating: bytes.span)
+        } catch {
+            throw .invalidUTF8
+        }
         var parser = Llmstxt.Parser(lines: Llmstxt.Line.split(bytes))
         return try parser.file()
     }
